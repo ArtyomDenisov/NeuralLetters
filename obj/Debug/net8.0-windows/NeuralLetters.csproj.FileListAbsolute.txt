@@ -1,0 +1,16 @@
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\bin\Debug\net8.0-windows\NeuralLetters.exe
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\bin\Debug\net8.0-windows\NeuralLetters.deps.json
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\bin\Debug\net8.0-windows\NeuralLetters.runtimeconfig.json
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\bin\Debug\net8.0-windows\NeuralLetters.dll
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\bin\Debug\net8.0-windows\NeuralLetters.pdb
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.Form1.resources
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.csproj.GenerateResource.cache
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.AssemblyInfoInputs.cache
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.AssemblyInfo.cs
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.csproj.CoreCompileInputs.cache
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.dll
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\refint\NeuralLetters.dll
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.pdb
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\NeuralLetters.genruntimeconfig.cache
+C:\Users\Артём\OneDrive\Рабочий стол\Интелектуальные системы и технологии\КР\NeuralLetters\NeuralLetters\obj\Debug\net8.0-windows\ref\NeuralLetters.dll
